@@ -1,0 +1,10 @@
+--- Validation Summary ---
+Total issues: 26
+By severity:
+  ERROR: 3
+  INFO: 23
+By validator:
+  dandi: 26
+By standard:
+  DANDI-LAYOUT: 23
+  N/A: 3
